@@ -269,7 +269,6 @@ html, body {
     text-decoration: underline;
 }
 
-/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
 
     .navbar {
